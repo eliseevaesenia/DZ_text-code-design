@@ -1,0 +1,49 @@
+flowchart TB
+A(Начало алгоритма) -->|Сработал будильник| B[Пробуждение]
+B --> C{Я опаздываю?}
+C -->|Да| D[Умыться]
+D -->1((Обрыв))
+2((Продолжение)) -->G[Иду в ванную]
+C -->|Нет| F{Позавтракать}
+F -->|Нет| E[Смотрю рилсы]
+E --> J{Проголодалась}
+J --> |Да| H
+J --> |Нет| D
+F -->|Да| H[Иду на кухню]
+H --> I[Ем]
+I --> D
+G --> K[Душ]
+K --> L[Сушу волосы]
+L --> M{Одеваюсь}
+M --> N[Хочу выглядеть красиво]
+N --> T{Перебираю весь шкаф}
+T --> U[Не нашла что надеть]
+U --> S
+T --> V[Нашла что надеть]
+V --> W[Накрасилась под образ]
+W --> O
+M --> R[Нет сил выглядеть красиво]
+R --> S[Надеваю что угодно]
+S --> O[Выхожу из дома]
+O --> P(Конец алгоритма)
+style B fill: #254E6E
+style C fill: #2F638A
+style D fill: #5BB9F5
+style E fill: #4186B5
+style F fill: #3B78A3
+style G fill: #7CCBFC
+style H fill: #4FA1D6
+style I fill: #58B0E8
+style J fill: #4894C7
+style K fill: #96D7FF
+style L fill: #A8DEFF
+style M fill: #C2E7FF
+style N fill: #D1EDFF
+style O fill: #F5FCFF
+style P fill: #FFFFFF
+style R fill: #E0F3FF
+style S fill: #F0F9FF
+style T fill: #E0F3FF
+style U fill: #DEFBFF
+style V fill: #DEFBFF
+style W fill: #F0F9FF
